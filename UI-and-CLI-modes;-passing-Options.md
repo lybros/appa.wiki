@@ -8,4 +8,8 @@ In CLI mode you must specify which action and with which project to perform. Opt
 * `./appa --mode=cli --cli_mode=open --project_path=/projects/cli-project/ --action=reconstruction` - opens an existent project and runs reconstruction.
 * `./appa --mode=cli --cli_mode=temp --images_path=/images/dataset0/ --action=reconstruction` - creates temporary project, performs an action and removes it afterwards. It may be useful to specify `--output_path` in this mode.
 
-In addition to these basic sets, you may also pass any parameters from `src/options.cpp`. Example: `./appa --mode=cli --cli_mode=temp --images_path=/images/dataset0/ --action=reconstruction --num_threads=4 --max_num_features=5000 --use_camera_intrinsics_prior --match_out_of_core --match_strategy=BruteForce` 
+In addition to these basic sets, you may also pass any parameters from `src/options.cpp`. 
+* Example: 
+```
+./appa --mode=cli --cli_mode=temp --images_path=/images/dataset0/ --action=reconstruction --num_threads=4 --max_num_features=5000 --use_camera_intrinsics_prior --match_out_of_core --match_strategy=BruteForce
+``` 
